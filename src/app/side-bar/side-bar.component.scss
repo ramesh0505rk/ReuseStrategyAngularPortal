@@ -1,0 +1,24 @@
+.sidebar {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 250px;
+    height: calc(100vh - 60px);
+    background-color: rgb(64, 64, 64);
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 10px 10px;
+    margin: 0;
+}
+
+.sidebar li {
+    display: flex;
+    align-items: center;
+    height: 2rem;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-weight: 400;
+    cursor: pointer;
+}

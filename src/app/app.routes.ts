@@ -8,9 +8,9 @@ export const routes: Routes = [
         component: HomeComponent,
         children: [
             { path: '', redirectTo: 'works', pathMatch: 'full' },
-            { path: 'works', loadChildren: () => import('./works/works.component').then(m => m.WorksComponent) },
-            { path: 'about', loadChildren: () => import('./about/about.component').then(m => m.AboutComponent) },
-            { path: 'contact', loadChildren: () => import('./contact/contact.component').then(m => m.ContactComponent) }
+            { path: 'works', loadComponent: () => import('./works/works.component').then(m => m.WorksComponent) },
+            { path: 'about', loadComponent: () => import('./about/about.component').then(m => m.AboutComponent) },
+            { path: 'contact', loadComponent: () => import('./contact/contact.component').then(m => m.ContactComponent) }
         ]
     },
 ];
